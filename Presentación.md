@@ -8,7 +8,7 @@ NavEvent es una aplicación móvil para Android que actúa como asistente person
 | Nombre          | Foto     | Biografía    |
 |-----------------|----------|--------------|
 | Andres Monsalva | ![Foto](URL_de_la_foto) | Biografía aquí |
-| Mateo Moreno    | ![Foto](URL_de_la_foto) | Biografía aquí |
+| Mateo Moreno    | ![Foto](URL_de_la_foto) | Estudiante de la Pontificia Universidad Javeriana. Interesado en programación y desarrollo, con conocimientos en Java, C++, C, R, HTML/CSS, SQL, Kotlin|
 | Jose Ontiveros  | ![Foto](URL_de_la_foto) | Biografía aquí |
 | Carlos Villegas | ![Foto](URL_de_la_foto) | Biografía aquí |
 
