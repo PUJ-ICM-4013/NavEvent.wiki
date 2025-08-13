@@ -6,11 +6,10 @@
 
 | Nombre       | Foto                          | Biografía                       |
 |--------------|-------------------------------|--------------------------------|
-| Juan Pérez   |  | |
-| María López  |  | |
-| Carlos Ruiz  |  | |
-| Ana Gómez    |  | |
-| Luis Torres  |  | |
+| Andres Monsalva |              |                 |
+| Mateo Moreno |                 |                |
+| Jose Ontiveros |              |                  |
+| Carlos Villegas |                |                     |
 
 ### Entregables
 
