@@ -5,19 +5,19 @@
 ### 1. Andres Monsalva Garzon
 Imagen
 
-Bibliografia corta
+Biografia corta
 
 ### 2. Mateo Moreno Muñoz
 Imagen
 
-Bibliografia corta
+Biografia corta
 
 ### 3. Jose Ontiveros Gutierrez
 Imagen
 
-Bibliografia corta
+Biografia corta
 
 ### 4. Carlos Villegas Ruiz
 Imagen
 
-Bibliografia corta
+Biografia corta
