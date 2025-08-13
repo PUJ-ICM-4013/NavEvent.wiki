@@ -1,25 +1,19 @@
-# NOMBRE GRUPO
-# NavEvent
+# Nombre del grupo
 
-## Integrantes
-### 1. Andres Monsalva Garzon
-Imagen
+## NavEvent
 
-Biografia corta
+### Integrantes
 
-### 2. Mateo Moreno Muñoz
-Imagen
+| Nombre       | Foto                          | Biografía                       |
+|--------------|-------------------------------|--------------------------------|
+| Juan Pérez   |  | |
+| María López  |  | |
+| Carlos Ruiz  |  | |
+| Ana Gómez    |  | |
+| Luis Torres  |  | |
 
-Biografia corta
+### Entregables
 
-### 3. Jose Ontiveros Gutierrez
-Imagen
-
-Biografia corta
-
-### 4. Carlos Villegas Ruiz
-Imagen
-
-Biografia corta
-
-## Entregables
+- Presentación de la propuesta
+- Historias de usuario
+- Diagrama de clases inicial
