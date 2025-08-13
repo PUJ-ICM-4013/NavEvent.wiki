@@ -15,8 +15,8 @@
 
 ### Entregables
 
-- Presentación de la propuesta  
-
-- Historias de usuario
-  
+- [Presentación de la propuesta](https://www.canva.com/design/DAGvP9JolNM/UBWCxzXRMruQa2Z0t7O6HA/edit?utm_content=DAGvP9JolNM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Historias de usuario](https://www.canva.com/design/DAGv_MQVYMs/Bhj1x9wUzM0b_fcB8GCBhQ/edit?utm_content=DAGv_MQVYMs&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - Diagrama de clases inicial
+
+![imagen](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Diagrama_de_clases.png)
