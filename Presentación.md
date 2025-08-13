@@ -16,5 +16,7 @@
 ### Entregables
 
 - Presentación de la propuesta  
-- Historias de usuario  
+
+- Historias de usuario
+  
 - Diagrama de clases inicial
