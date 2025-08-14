@@ -9,7 +9,7 @@ NavEvent es una aplicación móvil para Android que actúa como asistente person
 |-----------------|----------|--------------|
 | Andres Monsalva | ![Foto](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Multimedia/Andres_Manosalva.jpeg) | Biografía aquí |
 | Mateo Moreno    | ![Foto](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Multimedia/WhatsApp%20Image%202025-08-13%20at%204.41.40%20PM.jpeg) | Estudiante de la Pontificia Universidad Javeriana. Interesado en programación y desarrollo, con conocimientos en Java, C++, C, R, HTML/CSS, SQL, Kotlin|
-| Jose Ontiveros  | ![Foto](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Multimedia/JoseOntiveros.jpg) | Biografía aquí |
+| Jose Ontiveros  | ![Foto](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Multimedia/JoseOntiveros.jpg) | Estudiante de la Pontificia Universidad Javeriana, con conocimientos en C++, C, Python, Java, SQL, R, y experiencia en programación y desarrollo de software.|
 | Carlos Villegas | ![Foto](URL_de_la_foto) | Biografía aquí |
 
 ---
