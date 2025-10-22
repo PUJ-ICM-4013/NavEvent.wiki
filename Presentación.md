@@ -20,7 +20,7 @@ NavEvent es una aplicación móvil para Android que actúa como asistente person
 - [Historias de usuario](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Entrega1/Historias%20de%20Usuario.pdf)
 - Diagrama de clases inicial
 
-![imagen](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/Diagrama de Clases Actualizado.png)
+![imagen](https://github.com/PUJ-ICM-4013/NavEvent/blob/main/diagrama_de_clases_nuevo.png)
 
 
 ### [Entrega #1]()
